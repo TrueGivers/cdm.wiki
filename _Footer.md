@@ -4,22 +4,10 @@ There is no specific usage implementation for this repository, other than to ena
 # Entities
 The data entities covered by the CDM include the following:
 - [Donor](/TrueGivers/cdm/wiki/Donor)
-  - Individual
-  - Organization
-  - Corporation
-  - Foundation
-  - Government
 - Position
   - Employer
 - Relationship
-  - Household
-  - Employee
-  - Colleague
-  - Student
 - Contact mechanism
-  - Email address
-  - Mailing address
-  - Phone number
 - Social profile
 - Pledge
 - Donation
