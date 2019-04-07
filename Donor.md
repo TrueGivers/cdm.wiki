@@ -1,5 +1,5 @@
 # Overview
-A donor is an entity that gives gifts of some kind to a non-profit organization.  A donor may be an individual or a corporation which is how we reference the base types.
+A donor is an entity that gives gifts of some kind to a non-profit organization.  A donor may be an individual or a organization which is how we reference the base types.
 # Aliases
 * Constituent
 * Account
@@ -10,7 +10,7 @@ A donor is an entity that gives gifts of some kind to a non-profit organization.
 * Household
 # Attributes
 * Name
-  * (corporation) the legal name
+  * (organization) the legal name
   * (individual) all name parts
     * Salutation
     * Prefix
