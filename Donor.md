@@ -9,17 +9,16 @@ A donor is an entity that gives gifts of some kind to a non-profit organization.
 * Business
 * Household
 # Attributes
-* Name
-  * (organization) the legal name
-  * (individual) all name parts
-    * Salutation
-    * Prefix
-    * First
-    * Nick
-    * Middle
-    * Maiden
-    * Last
-    * Suffix
+* Name - (organization) the legal name
+* (individual) all name parts
+* Salutation
+* Prefix
+* First
+* Nick
+* Middle
+* Maiden
+* Last
+* Suffix
 * Designation
   * (individual) Professional designation like "RN"
   * (corporation) LLC, INC, PLC, etc.
