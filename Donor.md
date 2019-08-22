@@ -20,8 +20,6 @@ The base type for a donor is [Party](/truegivers/cdm/wiki/party)
 * Maiden - (individual)
 * Last - (individual)
 * Suffix - (individual)
-* Designation
-  * (individual) Professional designation like "RN"
-  * (corporation) LLC, INC, PLC, etc.
+* Designation - see [Party](/truegivers/cdm/wiki/party)
 
 # Relationships
