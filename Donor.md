@@ -3,7 +3,7 @@ A donor is an entity that gives gifts of some kind to a non-profit organization.
 # Inherits
 [Party](/truegivers/cdm/wiki/party)
 # Inherited Types
-* Individual
+* [Individual](/truegivers/cdm/wiki/individual)
 * Household
 * Organization
 # Aliases
