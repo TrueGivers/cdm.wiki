@@ -11,4 +11,4 @@
 * Last - 
 * Suffix - 
 * Gender - M/F or preferred pronouns (He, She)
-* Designation - see [Designations](/truegivers/cdm/wiki/designations)
+* Designation - see [Designations](/TrueGivers/cdm/blob/master/designations)
