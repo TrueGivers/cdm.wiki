@@ -15,16 +15,7 @@ The base type for a donor is [Party](/truegivers/cdm/wiki/party)
 * Foundation
 * Business
 * Household
-# Attributes
-* Name - (organization) the legal name
-* Salutation - (individual)
-* Prefix - (individual)
-* First - (individual)
-* Nick - (individual)
-* Middle - (individual)
-* Maiden - (individual)
-* Last - (individual)
-* Suffix - (individual)
-* Designation - see [Party](/truegivers/cdm/wiki/party)
-
 # Relationships
+Some of these are only available based on the inherited type
+* Positions
+* Contact mechanisms
