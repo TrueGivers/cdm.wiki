@@ -8,7 +8,10 @@ The data entities covered by the CDM include the following:
   - Employer
 - Relationship
 - Contact mechanism
-- Social profile
+  - Postal address
+  - Email address
+  - Phone number
+  - Social account
 - Pledge
 - Donation
 - Communication preference
